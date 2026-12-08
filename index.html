@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b16"><meta name="description" content="NovaSocial — videos, photos, and creators in one place.">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg">
+<title>NovaSocial</title>
+<style>
+:root{color-scheme:dark;--bg:#090b16;--panel:#111629;--line:#252d47;--text:#f5f6ff;--muted:#9ba5c1;--purple:#9b72ff;--cyan:#54d5ed}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}button{font:inherit;color:inherit;cursor:pointer}
+header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#090b16ed;backdrop-filter:blur(16px);z-index:3}
+.brand{font-size:21px;font-weight:850;letter-spacing:-.7px}.brand span{background:linear-gradient(90deg,#b28bff,#5ddcf0);background-clip:text;color:transparent}.actions{display:flex;gap:10px}.round{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel)}
+.layout{max-width:1100px;margin:auto;display:grid;grid-template-columns:210px minmax(0,650px) 210px;gap:22px;padding:22px 16px 90px}
+aside{position:sticky;top:84px;height:max-content}.nav{display:grid;gap:7px}.nav button{border:0;text-align:left;background:transparent;padding:12px;border-radius:12px;color:var(--muted)}.nav button.active,.nav button:hover{background:#1a2040;color:white}.nav b{margin-right:12px}
+main{min-width:0}.stories{display:flex;gap:14px;overflow:auto;padding:12px 0 20px}.story{flex:0 0 66px;text-align:center;font-size:11px;color:var(--muted)}.ring{width:58px;height:58px;margin:0 auto 6px;padding:3px;border-radius:50%;background:linear-gradient(135deg,var(--purple),var(--cyan))}.ring div{height:100%;border-radius:50%;background:#20243c;display:grid;place-items:center;font-size:22px;border:2px solid var(--bg)}
+.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px}.tabs button{background:transparent;border:0;color:var(--muted);padding:8px 13px;border-radius:20px}.tabs button.active{background:#282044;color:#d9caff}
+.post{margin-top:18px;border:1px solid var(--line);background:var(--panel);border-radius:18px;overflow:hidden}.posthead{display:flex;align-items:center;gap:10px;padding:13px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#744dce,#167b9c);font-weight:800}.handle{font-size:12px;color:var(--muted)}.media{height:350px;display:grid;place-items:center;text-align:center;padding:25px;background:radial-gradient(circle at 30% 20%,#6348a4,#1c3152 45%,#101729 80%)}.media.alt{background:radial-gradient(circle at 70% 25%,#286b80,#24304f 50%,#151529)}.media strong{font-size:30px;display:block;letter-spacing:-1px}.media small{color:#d1d6eb}.postactions{display:flex;gap:17px;padding:12px 14px}.postactions button{background:none;border:0;padding:0;font-size:20px}.caption{padding:0 14px 15px}.caption small{color:var(--muted)}
+.rightcard{border:1px solid var(--line);border-radius:16px;padding:15px;background:var(--panel);margin-bottom:12px}.rightcard p{color:var(--muted);font-size:13px}.rightcard button{background:#292047;border:1px solid #57428b;padding:8px 12px;border-radius:10px}
+.mobilebar{display:none;position:fixed;bottom:0;left:0;right:0;background:#0d1020f5;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:4;justify-content:space-around}.mobilebar button{border:0;background:none;font-size:21px}
+.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#242344;border:1px solid #57428b;border-radius:12px;padding:10px 15px;display:none;z-index:5}
+@media(max-width:850px){.layout{grid-template-columns:1fr;max-width:680px}.left,.right{display:none}.mobilebar{display:flex}.media{height:min(65vw,420px);min-height:260px}}
+</style>
+</head>
+<body>
+<header><div class="brand">✦ <span>NovaSocial</span></div><div class="actions"><button class="round" aria-label="Search" onclick="notify('Search is coming soon')">⌕</button><button class="round" aria-label="Messages" onclick="notify('Messages are coming soon')">✉</button></div></header>
+<div class="layout">
+<aside class="left"><nav class="nav"><button class="active"><b>⌂</b>Home</button><button onclick="notify('Explore is coming soon')"><b>⌕</b>Explore</button><button onclick="notify('Shorts are coming soon')"><b>▷</b>Short videos</button><button onclick="notify('Subscriptions are coming soon')"><b>▤</b>Following</button><button onclick="notify('Create is coming soon')"><b>＋</b>Create</button><button onclick="notify('Your profile is coming soon')"><b>◉</b>Profile</button></nav></aside>
+<main>
+<div class="stories">
+<div class="story"><div class="ring"><div>＋</div></div>Your story</div>
+<div class="story"><div class="ring"><div>🎨</div></div>maya.art</div>
+<div class="story"><div class="ring"><div>🎮</div></div>pixelplay</div>
+<div class="story"><div class="ring"><div>🎧</div></div>jules.music</div>
+<div class="story"><div class="ring"><div>🏀</div></div>hoopdaily</div>
+<div class="story"><div class="ring"><div>🌍</div></div>travelwithsam</div>
+</div>
+<div class="tabs"><button class="active">For you</button><button onclick="notify('Following feed is coming soon')">Following</button><button onclick="notify('Videos feed is coming soon')">Videos</button></div>
+<article class="post"><div class="posthead"><div class="avatar">M</div><div><b>maya.creates</b><div class="handle">Suggested creator · 2 hours ago</div></div></div><div class="media"><div><strong>Create without limits.</strong><small>Share your world on NovaSocial ✦</small></div></div><div class="postactions"><button onclick="like(this)">♡</button><button onclick="notify('Comments are coming soon')">▢</button><button onclick="notify('Sharing is coming soon')">↗</button></div><div class="caption"><b>maya.creates</b> A little inspiration for your day ✨<br><small>Prototype preview · Sample post</small></div></article>
+<article class="post"><div class="posthead"><div class="avatar">J</div><div><b>jules.music</b><div class="handle">Creator · Yesterday</div></div></div><div class="media alt"><div><strong>Sound. Story. Community.</strong><small>All your favorites, one place.</small></div></div><div class="postactions"><button onclick="like(this)">♡</button><button onclick="notify('Comments are coming soon')">▢</button><button onclick="notify('Sharing is coming soon')">↗</button></div><div class="caption"><b>jules.music</b> What are you creating today? 🎵<br><small>Prototype preview · Sample post</small></div></article>
+</main>
+<aside class="right"><div class="rightcard"><b>Welcome to NovaSocial</b><p>Videos, photos, stories, and creators — all together.</p><button onclick="notify('Sign up is coming soon')">Create account</button></div><div class="rightcard"><b>Coming next</b><p>Real accounts · Video uploads · Likes · Comments · Messages</p></div></aside>
+</div>
+<nav class="mobilebar"><button>⌂</button><button onclick="notify('Explore is coming soon')">⌕</button><button onclick="notify('Create is coming soon')">＋</button><button onclick="notify('Videos are coming soon')">▷</button><button onclick="notify('Profile is coming soon')">◉</button></nav>
+<div class="toast" id="toast"></div>
+<script>
+function notify(message){const t=document.getElementById('toast');t.textContent=message;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2200)}
+function like(button){button.textContent=button.textContent==='♡'?'♥':'♡';button.style.color=button.textContent==='♥'?'#ff6b9b':''}
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}
+</script>
+</body></html>
